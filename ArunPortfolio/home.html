@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>TITLE</title
+  ><meta name="description" content="SUMMARY" /><meta
+    property="og:title"
+    content="TITLE"
+  /><meta property="og:description" content="SUMMARY" /><link
+    rel="canonical"
+    href="BASEURL"
+  /><link rel="icon" href="/static/logo.svg" /><link
+    rel="stylesheet"
+    href="/static/style.css"
+  />
+  <body>
+    <header>
+      <a class="logo" href="/#home"
+        ><img src="/static/logo.svg" alt="" /> <b id="brand"></b
+      ></a>
+      <nav></nav>
+      <button id="search" aria-label="Search">⌕ <small>⌘ K</small></button
+      ><button id="theme" aria-label="Toggle theme">☼</button
+      ><button id="menu" aria-label="Menu">☰</button>
+    </header>
+    <main></main>
+    <div class="sound-control">
+      <button id="sound-toggle" type="button" aria-pressed="false" aria-label="Play ambient soundtrack"><span class="sound-bars" aria-hidden="true"><b></b><b></b><b></b><b></b></span><span id="sound-label">Sound off</span></button>
+      <input id="sound-volume" aria-label="Soundtrack volume" type="range" min="0" max="100" value="25" />
+      <audio id="soundtrack" src="/static/ambient.wav" loop preload="none"></audio>
+    </div>
+    <button id="float" data-ask="" aria-label="Talk to JARVIS">
+      <i></i> JARVIS
+    </button>
+    <dialog id="palette">
+      <button class="close">×</button
+      ><input
+        id="find"
+        placeholder="Search the portfolio"
+        aria-label="Search"
+      />
+      <div id="results"></div>
+    </dialog>
+    <dialog id="assistant">
+      <button class="close" aria-label="Close">×</button
+      ><button id="expand" aria-label="Toggle fullscreen">⛶</button>
+      <div class="aihead">
+        <i></i><strong>JARVIS</strong> <small id="status">Ready</small>
+      </div>
+      <select id="mode" aria-label="Assistant mode">
+        <option>Recruiter</option>
+        <option>Technical interviewer</option>
+        <option>Hackathon judge</option>
+        <option>Portfolio tour</option>
+      </select>
+      <div class="jarvis-signal">
+        <div class="holo-stage"><canvas id="holo-core" aria-label="Interactive three dimensional orange holographic core"></canvas></div>
+        <div class="holo-info"><small>JARVIS / HOLOGRAPHIC INTERFACE</small><strong>Arc core</strong><span>● Local profile connected</span><p>Drag the core to rotate it.</p></div>
+      </div>
+      <div id="chat" aria-live="polite"></div>
+      <div id="suggest"></div>
+      <form id="ask">
+        <input
+          required
+          id="q"
+          maxlength="600"
+          placeholder="Ask about Arun…"
+          aria-label="Question"
+        /><button id="mic" type="button">Voice</button
+        ><button class="primary">Send</button>
+      </form>
+      <label><input type="checkbox" id="speak" /> Read answers aloud</label
+      ><canvas id="wave" width="130" height="24"></canvas>
+    </dialog>
+    <script src="/static/app.js" defer></script>
+  <script src="/static/sound.js" defer></script><script src="/static/hologram.js" defer></script></body>
+</html>

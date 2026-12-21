@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Portfolio editor</title
+  ><link rel="stylesheet" href="/static/style.css" />
+  <body style="--accent: #76dbff">
+    <header>
+      <button id="save">Save draft</button
+      ><a href="/?preview" target="_blank">Preview saved draft</a
+      ><button class="primary" id="publish">Publish</button><output></output>
+    </header>
+    <article>
+      <h2>Portfolio editor</h2>
+      <p>
+        Everything published here, including source notes, is public. Remove
+        private details before publishing. Separate technologies with commas,
+        architecture stages with | and stage descriptions with :: and screenshot
+        paths with spaces.
+      </p>
+      <details>
+        <summary>Import résumé or documentation</summary>
+        <input id="pdf" type="file" accept="application/pdf,.md,.txt" /><input
+          id="repo"
+          placeholder="Public GitHub repository URL"
+        /><button id="fetch">Load README for review</button
+        ><textarea
+          id="review"
+          placeholder="Review extracted text here"
+        ></textarea
+        ><button id="approve">Add reviewed text to public notes draft</button>
+      </details>
+      <div id="fields"></div>
+      <h2>Contact inbox</h2>
+      <div
+        id="inbox"
+        style="white-space: pre-wrap; overflow-wrap: anywhere"
+      ></div>
+    </article>
+    <script src="/static/editor.js"></script>
+  </body>
+</html>

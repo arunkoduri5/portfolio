@@ -1,0 +1,97 @@
+{
+  "profile": {
+    "name": "Koduri Arun",
+    "headline": "Computer Science & Engineering",
+    "intro": "I build full-stack applications for everyday problems, from renting farm equipment to tracking how a car uses fuel.",
+    "about": "I’m a third-year B.Tech student at Geethanjali College of Engineering and Technology. Java is my strongest language. I enjoy following a problem from the interface down to the database, and I’m looking for opportunities in software development.",
+    "github": "arunkoduri5",
+    "linkedin": "https://www.linkedin.com/in/koduri-arun-01227a372/",
+    "availability": "",
+    "accent": "#67e6ff",
+    "salesforce": "https://www.salesforce.com/trailblazer/z2b9rmqjplbt4yksu9",
+    "leetcode": "https://leetcode.com/u/Arun_Koduri/"
+  },
+  "projects": [
+    {
+      "title": "Smart Vehicle",
+      "category": "Analytics",
+      "problem": "How can drivers see what they spend on fuel and when their vehicle needs attention?",
+      "solution": "I built a responsive dashboard that brings service reminders, expenses, mileage and fuel efficiency into one place. Drivers can explore a 3D vehicle and review personalized recommendations.",
+      "stack": "Python, FastAPI, SQLite, JavaScript, Three.js",
+      "flow": "JavaScript and Three.js::The dashboard pairs an interactive 3D vehicle with fuel, mileage and expense data. | Python and FastAPI::FastAPI provides the Python backend for the tracking application. | SQLite::SQLite is the storage layer. Table definitions are not documented in the résumé.",
+      "notes": "Motorcare calculates mileage between full tanks. If a driver travels 300 km and adds 5 litres at a partial stop and 15 at the next full tank, the result is 15 km/L. Service reminders use both date and odometer thresholds. The demo garage uses fictional records.",
+      "repo": "https://github.com/arunkoduri5/Smart-Vehicle-Maintenace",
+      "demo": "",
+      "images": "/static/smart.jpg",
+      "featured": true
+    },
+    {
+      "title": "AgriCloud",
+      "category": "Cloud",
+      "problem": "How can farmers browse and book rental equipment while administrators manage the same service?",
+      "solution": "I independently designed and built separate farmer and administrator portals. Farmers can browse equipment and book rentals through the application.",
+      "stack": "React.js, JavaScript, Firebase, Tailwind CSS, Vercel",
+      "flow": "Farmer and admin portals::The farmer portal supports browsing and booking. Administration has its own interface. | React.js and Tailwind CSS::The interface uses React with JavaScript and Tailwind CSS. | Firebase::The application integrates Firebase cloud services and is hosted on Vercel.",
+      "notes": "The live interface is branded AgriRent. The app supports local browser demonstrations. Cloud mode uses Firebase Authentication and Cloud Firestore. Activity in the local demo does not demonstrate synchronization across users.",
+      "repo": "https://github.com/arunkoduri5/AgriCloud",
+      "demo": "https://agri-cloud-nine.vercel.app/",
+      "images": "/static/agri.jpg",
+      "featured": true
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": "Java, C, Python, JavaScript, Go"
+    },
+    {
+      "group": "Web & backend",
+      "items": "HTML, CSS, React.js, Node.js, Tailwind CSS, Firebase, FastAPI, Three.js"
+    },
+    {
+      "group": "Databases",
+      "items": "MySQL, SQLite, PostgreSQL"
+    },
+    {
+      "group": "Cloud & tools",
+      "items": "AWS, Vercel, Git, GitHub, VS Code"
+    },
+    {
+      "group": "Foundations",
+      "items": "OOP, DSA, DBMS, SDLC, Operating Systems, Computer Networks"
+    }
+  ],
+  "journey": [
+    {
+      "date": "2028 · Expected",
+      "title": "B.Tech in Computer Science and Engineering",
+      "detail": "Geethanjali College of Engineering and Technology · CGPA 8.1/10"
+    },
+    {
+      "date": "22 Apr – 22 Jun 2026",
+      "title": "Web Development & Cloud Integration Intern",
+      "detail": "Skill Dzire · Completed the internship and received a completion certificate."
+    },
+    {
+      "date": "Intermediate",
+      "title": "Narayana Jr College",
+      "detail": "Telangana State Board of Intermediate Education · 84.4%"
+    },
+    {
+      "date": "Class X",
+      "title": "Sri Chaitanya International School",
+      "detail": "CBSE · 71.8%"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Salesforce Certified Platform Developer",
+      "detail": "Issued 19 October 2026"
+    },
+    {
+      "title": "Coding practice",
+      "detail": "105 LeetCode problems solved · CodeChef rating 957 at the time of the résumé"
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,16 @@
+{
+  "environment": "Local mobile emulation, homepage, no provider keys",
+  "version": "13.9.1",
+  "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": "1.5\u00a0s",
+    "cumulative-layout-shift": "0",
+    "total-blocking-time": "100\u00a0ms"
+  }
+}
